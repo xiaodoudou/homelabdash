@@ -4,6 +4,12 @@ Changes that people running homelabdash or writing plugins would notice. The for
 
 ## [Unreleased]
 
+## [0.6.10] - 2026-11-30
+
+### Changed
+
+- **Dependencies updated** within their versions: express-rate-limit 8.7.5, jsonata 2.3.0 and ws 8.23.0 on the server, Vue 3.5.46 on the page, and the build and test tools. Nothing changes in how the dashboard works.
+
 ## [0.6.9] - 2026-11-26
 
 ### Added
