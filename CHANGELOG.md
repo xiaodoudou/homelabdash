@@ -8,7 +8,7 @@ Changes that people running homelabdash or writing plugins would notice. The for
 
 ### Changed
 
-- **Dependencies updated**: jsonata 2.3.1 and ws 8.23.1 on the server, Vue 3.5.47 on the page, and the build and test tools (jsdom 31, Vite 8.4.1, ESLint 10.16). A moderate glob advisory in the test tools is fixed too. Nothing changes in how the dashboard works.
+- **Dependencies updated**: jsonata 2.3.1 and ws 8.23.1 on the server, Vue 3.5.47 on the page, and the build and test tools (jsdom 31, Vite 8.4.1, ESLint 10.16). The glob and minimatch advisories in the build and test tools are fixed too. Nothing changes in how the dashboard works.
 
 ## [0.6.10] - 2026-11-30
 
