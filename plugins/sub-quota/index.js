@@ -208,7 +208,7 @@ export default {
             value: used(s),
             max: s.total,
             format: 'bytes',
-            detail: `${Math.round(usedPercent(s))}%${s.expire ? ` - expires ${day(s.expire)}` : ''}`,
+            detail: `${Math.round(usedPercent(s))}% (${bytes(Math.max(0, s.total - used(s)))} remaining)${s.expire ? ` - expires ${day(s.expire)}` : ''}`,
             warn,
             crit: 100
           })

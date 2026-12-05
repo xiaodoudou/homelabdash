@@ -4,6 +4,12 @@ Changes that people running homelabdash or writing plugins would notice. The for
 
 ## [Unreleased]
 
+## [0.6.12] - 2026-12-05
+
+### Changed
+
+- **VPN quota bars show the traffic left**: next to the percent used, for example "28% (72.0 GB remaining) - expires 2030-01-01".
+
 ## [0.6.11] - 2026-12-04
 
 ### Changed
