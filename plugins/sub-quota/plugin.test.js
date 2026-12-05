@@ -24,8 +24,8 @@ test('one bar per subscription with percent and expiry', async () => {
     ['Provider A', 1073741824 + 29001613312, 107374182400, 'bytes'],
     ['Provider B', 98784247808, 107374182400, 'bytes']
   ])
-  assert.equal(r.view.items[0].detail, `28% - expires ${localDay(1893499200)}`)
-  assert.equal(r.view.items[1].detail, '92%', 'an empty expire means no expiry')
+  assert.equal(r.view.items[0].detail, `28% (72.0 GB remaining) - expires ${localDay(1893499200)}`)
+  assert.equal(r.view.items[1].detail, '92% (8.0 GB remaining)', 'an empty expire means no expiry')
 })
 
 test('stats view shows the used percent', async () => {

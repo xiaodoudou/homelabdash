@@ -35,7 +35,7 @@ The URL carries the account token: put the token, or the whole URL, in a secret.
 ## Options
 
 `view`:
-- `progress` (default): one bar per subscription, used (upload + download) out of the total, with the percent and the expiry date ("28% - expires 2030-01-01", or only the percent when the provider sends no expiry)
+- `progress` (default): one bar per subscription, used (upload + download) out of the total, with the percent, the traffic left and the expiry date ("28% (72.0 GB remaining) - expires 2030-01-01", without the date when the provider sends no expiry)
 - `stats`: the used percent of each subscription
 
 A subscription that fails (HTTP error, no header) shows its error in its own row; the others still update.
