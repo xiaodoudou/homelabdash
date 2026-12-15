@@ -4,6 +4,16 @@ Changes that people running homelabdash or writing plugins would notice. The for
 
 ## [Unreleased]
 
+## [0.6.13] - 2026-12-15
+
+### Security
+
+- **ws 8.23.2** on the server fixes two ways a client of the WebSocket at `/api/ws` could stop the dashboard (GHSA-rx28-c24h-x234, GHSA-w7p6-25gg-jppr), and **jsonata 2.3.3** fixes two expressions that could exhaust memory or CPU (GHSA-5x6m-5jx3-q68p, GHSA-rh36-2cjc-63v9).
+
+### Changed
+
+- **Dependencies updated** within their versions: chokidar 6.0.1, express-rate-limit 8.7.6 and newer icon sets on the server, and the build and test tools (jsdom 31.3, Vite 8.4.3, ESLint 10.17). Nothing changes in how the dashboard works.
+
 ## [0.6.12] - 2026-12-05
 
 ### Changed
