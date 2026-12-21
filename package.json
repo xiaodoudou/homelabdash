@@ -50,7 +50,7 @@
     "express-rate-limit": "^8.7.6",
     "jsonata": "^2.3.3",
     "ssh2": "^1.17.0",
-    "ws": "^8.23.2",
+    "ws": "^8.23.3",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
@@ -59,17 +59,17 @@
     "@types/node": "^26.6.12",
     "@types/ssh2": "^1.15.6",
     "@types/ws": "^8.18.2",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/test-utils": "^2.6.0",
     "country-flag-emoji-polyfill": "^0.1.10",
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.13.0",
     "globals": "^17.15.0",
     "jsdom": "^31.3.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2",
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   },
   "overrides": {
     "minimatch": "^11.0.1",
