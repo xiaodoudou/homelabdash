@@ -4,6 +4,16 @@ Changes that people running homelabdash or writing plugins would notice. The for
 
 ## [Unreleased]
 
+## [0.6.14] - 2026-12-30
+
+### Security
+
+- **ws 8.23.4** fixes two remote denial of service bugs in the WebSocket library the server uses (GHSA-8862-65x6-997w, GHSA-25qv-j4h4-x525).
+
+### Changed
+
+- **Dependencies updated**: ssh2 2.0.0, ajv 8.21 and newer icons on the server, Vue 3.5.48 on the page, and the build and test tools (Vite 8.4.6, TypeScript 7.1). The new glob and minimatch advisories in the build and test tools are fixed too. ssh2 2.0 no longer offers zlib compression by default; nothing else changes in how the dashboard works.
+
 ## [0.6.13] - 2026-12-15
 
 ### Security
